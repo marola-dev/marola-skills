@@ -1,23 +1,23 @@
 {
  "etags": {
-  "list:h0ffmann:1": "\"b370df79287fbde05f5b7318d4617a34228be40c58d6f5810413fa8570b9530c\"",
-  "list:h0ffmann:2": "\"ed7a47232c0a7b0dea22779f65686c87f96b28607b4607d119650bbb49317391\"",
-  "list:marola-dev:1": "\"c343e4c00c75b8e234f438db719f9e6c5beaabeebdcfe49fe9fdc2551e79f1bb\"",
-  "repo:Cocoon-AI/architecture-diagram-generator": "\"330e7194cad76cb1d254199167e2e82e4d56847c8754ce65db9ee051aa80b90e\"",
-  "repo:DietrichGebert/ponytail": "\"12d44678e566e4bec0164d6efd55f7319ccb9882fbe2e13a606388a86faf7e9f\"",
-  "repo:Graphify-Labs/graphify": "\"71cd7c9dee9d8a439299d4b76e414fc454593f962285e44dc846772bf42e4827\"",
-  "repo:Leonxlnx/taste-skill": "\"d997903ed9ad5bec0b4bf261dd2275d4b830aa1e86a6609f6b233b7db20145d1\"",
-  "repo:Orchestra-Research/AI-Research-SKILLs": "\"f591dc44376ed2bb2a0272e782afb3748d58de9901f9b590836a47769d5a7eb5\"",
-  "repo:anthropics/skills": "\"1738b4217df12c94d7e54a3fa8acc9bb2a22bb0effd56ea7042e87946d948cf8\"",
-  "repo:blader/humanizer": "\"44b4d0c885c6794f44df0e4c102cf582f021299949629f1223544104f991cd6b\"",
-  "repo:cloudflare/skills": "\"8d18d63ca8960f047b768e4b0fb496a6a438866cefbc3d62a3ddde70fd7ea8d3\"",
-  "repo:duckdb/duckdb-skills": "\"149077158f4f23f65c606df6622487baa79c671335a141dbe7dc633b1681f698\"",
-  "repo:emilkowalski/skills": "\"1c1275dd0802b54fff3de46cd2249cf6400be323302244d819b82ba5ea1d3a40\"",
-  "repo:fabricioctelles/skills": "\"14010435adf17f67eba37899d36507eccaa0549d40501d8713192367f6c3767e\"",
-  "repo:mapbox/mapbox-agent-skills": "\"872b07e658b20029655f767eb68ce0490e663e8b824dc17a4380dc7d2515c300\"",
-  "repo:maplibre/maplibre-agent-skills": "\"48c7b539fbb3c3d6cb61b0cd2d4754402fd58748ed07e166e3e5ce209f05e5b0\"",
-  "repo:multica-ai/andrej-karpathy-skills": "\"ab5e17f5bc6565d58cc8d7e1f5d2933f59b58472d1b0b09722a06298910008ad\"",
-  "repo:zircote-plugins/github-social": "\"77f06b2cf2f18db49e78edeb3c1513912953edba9ef3179d34f994abe9303112\""
+  "list:h0ffmann:1": "\"c8db4fd1a9ac2f0fa4b23c13ba0e2d2b115e3070a83d3b687159dabd1518534d\"",
+  "list:h0ffmann:2": "\"4178cfe28874d2144876e1fcc54979dacfcbd2b35578f335634ba71a327b46dc\"",
+  "list:marola-dev:1": "\"39c9e9797d9c329ffcf133afee3a06e6f253bbfd3d3d36dff7727c1c103680ef\"",
+  "repo:Cocoon-AI/architecture-diagram-generator": "\"918394d15860603f7c6659fedd70a6007d92ddfb599041802db814fee568ecca\"",
+  "repo:DietrichGebert/ponytail": "\"c43eaa3019c6e0ae07ad1935e891769a7a01c443b28b62ff11417d893c1af48a\"",
+  "repo:Graphify-Labs/graphify": "\"b981aad86e40bf0cc70e5204de3cf507baa25c469041f64be0e20919b9db8191\"",
+  "repo:Leonxlnx/taste-skill": "\"23a1dda76dd85746d9dcf606b8d4b67d685cf674603889803c4c7e8f208316f8\"",
+  "repo:Orchestra-Research/AI-Research-SKILLs": "\"1bb9f789a9b30ee17e5975fb7a39a198a3ca95ec67e2755d47f1fe3a36f15b96\"",
+  "repo:anthropics/skills": "\"94d1af84b16492c94e421a92c7c495b18ac5ea077bc55f13ec38c155f5709cd1\"",
+  "repo:blader/humanizer": "\"86773dc31a6d66d86b19a6039825d139514b65a79e46e31e2ce011195478e171\"",
+  "repo:cloudflare/skills": "\"90a0e479e6ed8d0f0533b8ea493e96849923ecf65cbb76edcc4fadf3be72fbd4\"",
+  "repo:duckdb/duckdb-skills": "\"0e5da79a68feef082eae86bdbaf5b8c8c37843e5fd157e92d89fa37a35fb3dd4\"",
+  "repo:emilkowalski/skills": "\"a77ae743947143561b4123ae9f3785141d8612c8bf5e6b39951ac21d90ca5ade\"",
+  "repo:fabricioctelles/skills": "\"d496b45401c50a50945539704f1b8814fd72993f7b4e1a69cec374e1b7fa9796\"",
+  "repo:mapbox/mapbox-agent-skills": "\"9b8cfdbe1f2b5b2ff753195ece8a67cb326666db5cbdfb695eb711a760c8ef36\"",
+  "repo:maplibre/maplibre-agent-skills": "\"da99656558c8d9eddb41c2c7aeff21f1e4f035b6860d0b4e7747c48db7618f4a\"",
+  "repo:multica-ai/andrej-karpathy-skills": "\"03dd41c038897db29e8d854d13ad911e2bc912547c983c3e900368e865100d9b\"",
+  "repo:zircote-plugins/github-social": "\"fb5941a210bd8556dc332bddcd0583fc4cfdca93a80073f9351d8fbbc568a2c1\""
  },
  "listings": {
   "h0ffmann:1": {
@@ -176,7 +176,7 @@
    ]
   },
   "h0ffmann:2": {
-   "raw": 47,
+   "raw": 48,
    "repos": [
     {
      "branch": "main",
@@ -255,7 +255,7 @@
    "repos": [
     {
      "branch": "main",
-     "pushed_at": "2026-11-25T11:47:36Z",
+     "pushed_at": "2026-11-27T11:04:01Z",
      "repo": "marola-dev/.github"
     },
     {
@@ -265,7 +265,7 @@
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-25T14:56:04Z",
+     "pushed_at": "2026-11-28T13:35:19Z",
      "repo": "marola-dev/marola"
     },
     {
@@ -310,12 +310,12 @@
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-25T13:10:38Z",
+     "pushed_at": "2026-11-27T19:10:58Z",
      "repo": "marola-dev/marola-site"
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-24T17:38:14Z",
+     "pushed_at": "2026-11-27T16:35:53Z",
      "repo": "marola-dev/marola-skills"
     },
     {
@@ -337,12 +337,12 @@
   },
   "repo:Graphify-Labs/graphify": {
    "branch": "v8",
-   "pushed_at": "2026-11-25T13:52:46Z",
+   "pushed_at": "2026-11-28T04:04:49Z",
    "repo": "Graphify-Labs/graphify"
   },
   "repo:Leonxlnx/taste-skill": {
    "branch": "main",
-   "pushed_at": "2026-11-25T16:03:21Z",
+   "pushed_at": "2026-11-26T23:58:12Z",
    "repo": "Leonxlnx/taste-skill"
   },
   "repo:Orchestra-Research/AI-Research-SKILLs": {
@@ -362,7 +362,7 @@
   },
   "repo:cloudflare/skills": {
    "branch": "main",
-   "pushed_at": "2026-11-24T17:10:13Z",
+   "pushed_at": "2026-11-25T19:35:41Z",
    "repo": "cloudflare/skills"
   },
   "repo:duckdb/duckdb-skills": {
@@ -377,7 +377,7 @@
   },
   "repo:fabricioctelles/skills": {
    "branch": "main",
-   "pushed_at": "2026-11-20T18:16:38Z",
+   "pushed_at": "2026-11-25T23:30:44Z",
    "repo": "fabricioctelles/skills"
   },
   "repo:mapbox/mapbox-agent-skills": {
@@ -387,7 +387,7 @@
   },
   "repo:maplibre/maplibre-agent-skills": {
    "branch": "main",
-   "pushed_at": "2026-11-25T11:22:42Z",
+   "pushed_at": "2026-11-28T10:50:32Z",
    "repo": "maplibre/maplibre-agent-skills"
   },
   "repo:multica-ai/andrej-karpathy-skills": {
@@ -730,14 +730,14 @@
    "branch": "v8",
    "group": "watch",
    "owner": "Graphify-Labs",
-   "pushed_at": "2026-11-25T13:52:46Z",
+   "pushed_at": "2026-11-28T04:04:49Z",
    "repo": "Graphify-Labs/graphify"
   },
   "Leonxlnx/taste-skill": {
    "branch": "main",
    "group": "watch",
    "owner": "Leonxlnx",
-   "pushed_at": "2026-11-25T16:03:21Z",
+   "pushed_at": "2026-11-26T23:58:12Z",
    "repo": "Leonxlnx/taste-skill"
   },
   "Orchestra-Research/AI-Research-SKILLs": {
@@ -765,7 +765,7 @@
    "branch": "main",
    "group": "watch",
    "owner": "cloudflare",
-   "pushed_at": "2026-11-24T17:10:13Z",
+   "pushed_at": "2026-11-25T19:35:41Z",
    "repo": "cloudflare/skills"
   },
   "duckdb/duckdb-skills": {
@@ -786,7 +786,7 @@
    "branch": "main",
    "group": "watch",
    "owner": "fabricioctelles",
-   "pushed_at": "2026-11-20T18:16:38Z",
+   "pushed_at": "2026-11-25T23:30:44Z",
    "repo": "fabricioctelles/skills"
   },
   "h0ffmann/astrbot_dw_ext_br_south_disaster": {
@@ -803,20 +803,6 @@
    "pushed_at": "2026-11-23T16:29:44Z",
    "repo": "h0ffmann/awesome-neurosymbolic-ai"
   },
-  "h0ffmann/boat-tracker": {
-   "branch": "master",
-   "group": "own",
-   "owner": "h0ffmann",
-   "pushed_at": "2026-11-12T16:59:00Z",
-   "repo": "h0ffmann/boat-tracker"
-  },
-  "h0ffmann/chaceon": {
-   "branch": "main",
-   "group": "own",
-   "owner": "h0ffmann",
-   "pushed_at": "2026-11-11T05:13:28Z",
-   "repo": "h0ffmann/chaceon"
-  },
   "h0ffmann/closed-source": {
    "branch": "main",
    "group": "own",
@@ -831,26 +817,12 @@
    "pushed_at": "2026-11-20T15:50:33Z",
    "repo": "h0ffmann/h0ffmann"
   },
-  "h0ffmann/legacy-CSUB": {
-   "branch": "master",
-   "group": "own",
-   "owner": "h0ffmann",
-   "pushed_at": "2026-11-12T16:41:39Z",
-   "repo": "h0ffmann/legacy-CSUB"
-  },
   "h0ffmann/proof": {
    "branch": "main",
    "group": "own",
    "owner": "h0ffmann",
    "pushed_at": "2026-11-17T00:03:04Z",
    "repo": "h0ffmann/proof"
-  },
-  "h0ffmann/ww3-dia-gpu-v2": {
-   "branch": "main",
-   "group": "own",
-   "owner": "h0ffmann",
-   "pushed_at": "2026-11-11T15:11:37Z",
-   "repo": "h0ffmann/ww3-dia-gpu-v2"
   },
   "h0ffmann/ww3-gpu": {
    "branch": "main",
@@ -870,14 +842,14 @@
    "branch": "main",
    "group": "watch",
    "owner": "maplibre",
-   "pushed_at": "2026-11-25T11:22:42Z",
+   "pushed_at": "2026-11-28T10:50:32Z",
    "repo": "maplibre/maplibre-agent-skills"
   },
   "marola-dev/.github": {
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-25T11:47:36Z",
+   "pushed_at": "2026-11-27T11:04:01Z",
    "repo": "marola-dev/.github"
   },
   "marola-dev/awesome-ocean-sciences": {
@@ -891,7 +863,7 @@
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-25T14:56:04Z",
+   "pushed_at": "2026-11-28T13:35:19Z",
    "repo": "marola-dev/marola"
   },
   "marola-dev/marola-agents": {
@@ -954,14 +926,14 @@
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-25T13:10:38Z",
+   "pushed_at": "2026-11-27T19:10:58Z",
    "repo": "marola-dev/marola-site"
   },
   "marola-dev/marola-skills": {
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-24T17:38:14Z",
+   "pushed_at": "2026-11-27T16:35:53Z",
    "repo": "marola-dev/marola-skills"
   },
   "marola-dev/marola-swim": {
@@ -4694,8 +4666,8 @@
    "upstream_of": ""
   },
   "fabricioctelles/skills:skills/design-md-validator/SKILL.md": {
-   "blob": "fa1a33b4b93c4b54a1b8c0823b5f5e864b1386b6",
-   "changed": "2026-10-29",
+   "blob": "8432217c8c75cf6ecafc6cb5710ad907ab8bb054",
+   "changed": "2026-11-28",
    "description": "Validate DESIGN.md files against the official Google specification using the `@google/design.md` CLI linter. Works with local files. Use when the user wants to lint a DESIGN.md, check spec compliance,",
    "first_seen": "2026-10-15",
    "group": "watch",
@@ -5012,24 +4984,6 @@
    "path": ".agents/skills/asd-ste100/SKILL.md",
    "pin": "",
    "repo": "h0ffmann/astrbot_dw_ext_br_south_disaster",
-   "review": "new",
-   "tag": "untagged",
-   "upstream": "",
-   "upstream_of": ""
-  },
-  "h0ffmann/chaceon:.agents/skills/ww3-port/SKILL.md": {
-   "blob": "ab4dad468673892d2846529a036b98f6459824a7",
-   "changed": "2026-11-17",
-   "description": "The traps of translating a WAVEWATCH III Fortran routine to no_std Rust for Rust-CUDA and rust-gpu. Use while translating or reviewing a routine, when a Rust result differs from the Fortran reference ",
-   "first_seen": "2026-11-17",
-   "group": "own",
-   "hold": "",
-   "kind": "skill",
-   "local_edits": "",
-   "name": "ww3-port",
-   "path": ".agents/skills/ww3-port/SKILL.md",
-   "pin": "",
-   "repo": "h0ffmann/chaceon",
    "review": "new",
    "tag": "untagged",
    "upstream": "",
@@ -6145,8 +6099,8 @@
    "upstream_of": ""
   },
   "maplibre/maplibre-agent-skills:skills/maplibre-cartography/SKILL.md": {
-   "blob": "be19b79bd50ec601f20547e5057d384f3954b9af",
-   "changed": "2026-11-25",
+   "blob": "1c868f11c3874309d4f917e89d8da1bcace750d8",
+   "changed": "2026-11-28",
    "description": "Cartographic principles for MapLibre GL JS \u2014 label and symbol legibility on imagery vs. vector basemaps, figure-ground for point icons, styling vector roads over aerial imagery, visual hierarchy, laye",
    "first_seen": "2026-11-25",
    "group": "watch",
@@ -6179,8 +6133,8 @@
    "upstream_of": ""
   },
   "maplibre/maplibre-agent-skills:skills/maplibre-mapbox-migration/SKILL.md": {
-   "blob": "66bef894c40427fafa8ee4bca2dc5e8bcc132f29",
-   "changed": "2026-11-25",
+   "blob": "66e1fedd2bc48d8ef2f190902482cb616c6548e0",
+   "changed": "2026-11-28",
    "description": "Migrating from Mapbox GL JS to MapLibre GL JS \u2014 package, import and namespace changes, removing the access token, replacing mapbox:// styles, tile sources, plugin equivalents (draw, geocoder, directio",
    "first_seen": "2026-11-25",
    "group": "watch",
@@ -6230,8 +6184,8 @@
    "upstream_of": ""
   },
   "maplibre/maplibre-agent-skills:skills/maplibre-running-evals/SKILL.md": {
-   "blob": "63e25e053030779d70d741b61bb49100706f2791",
-   "changed": "2026-11-25",
+   "blob": "dfc3857e2383e3ae310a161812effa776e9cea82",
+   "changed": "2026-11-28",
    "description": "The step-by-step procedure for running this repo's Promptfoo evals with a generator and a judge over provider APIs. Use when starting a new skill and needing a baseline before writing content, when a ",
    "first_seen": "2026-11-25",
    "group": "watch",
@@ -6298,8 +6252,8 @@
    "upstream_of": ""
   },
   "maplibre/maplibre-agent-skills:skills/maplibre-terrain-rendering/SKILL.md": {
-   "blob": "062fca3a69d2fea0f824332ff0883243318eedc4",
-   "changed": "2026-11-25",
+   "blob": "b4c16c33c0b45c392271356db7e5dafe50743626",
+   "changed": "2026-11-28",
    "description": "Drawing elevation in MapLibre GL JS once a raster-dem source works \u2014 hillshade and `hillshade-method`, the `color-relief` layer and the `[\"elevation\"]` expression, runtime contours with `maplibre-cont",
    "first_seen": "2026-11-25",
    "group": "watch",
