@@ -1,23 +1,23 @@
 {
  "etags": {
-  "list:h0ffmann:1": "\"c8db4fd1a9ac2f0fa4b23c13ba0e2d2b115e3070a83d3b687159dabd1518534d\"",
-  "list:h0ffmann:2": "\"4178cfe28874d2144876e1fcc54979dacfcbd2b35578f335634ba71a327b46dc\"",
-  "list:marola-dev:1": "\"39c9e9797d9c329ffcf133afee3a06e6f253bbfd3d3d36dff7727c1c103680ef\"",
-  "repo:Cocoon-AI/architecture-diagram-generator": "\"918394d15860603f7c6659fedd70a6007d92ddfb599041802db814fee568ecca\"",
-  "repo:DietrichGebert/ponytail": "\"c43eaa3019c6e0ae07ad1935e891769a7a01c443b28b62ff11417d893c1af48a\"",
-  "repo:Graphify-Labs/graphify": "\"b981aad86e40bf0cc70e5204de3cf507baa25c469041f64be0e20919b9db8191\"",
-  "repo:Leonxlnx/taste-skill": "\"23a1dda76dd85746d9dcf606b8d4b67d685cf674603889803c4c7e8f208316f8\"",
-  "repo:Orchestra-Research/AI-Research-SKILLs": "\"1bb9f789a9b30ee17e5975fb7a39a198a3ca95ec67e2755d47f1fe3a36f15b96\"",
-  "repo:anthropics/skills": "\"94d1af84b16492c94e421a92c7c495b18ac5ea077bc55f13ec38c155f5709cd1\"",
-  "repo:blader/humanizer": "\"86773dc31a6d66d86b19a6039825d139514b65a79e46e31e2ce011195478e171\"",
-  "repo:cloudflare/skills": "\"90a0e479e6ed8d0f0533b8ea493e96849923ecf65cbb76edcc4fadf3be72fbd4\"",
-  "repo:duckdb/duckdb-skills": "\"0e5da79a68feef082eae86bdbaf5b8c8c37843e5fd157e92d89fa37a35fb3dd4\"",
-  "repo:emilkowalski/skills": "\"a77ae743947143561b4123ae9f3785141d8612c8bf5e6b39951ac21d90ca5ade\"",
-  "repo:fabricioctelles/skills": "\"d496b45401c50a50945539704f1b8814fd72993f7b4e1a69cec374e1b7fa9796\"",
-  "repo:mapbox/mapbox-agent-skills": "\"9b8cfdbe1f2b5b2ff753195ece8a67cb326666db5cbdfb695eb711a760c8ef36\"",
-  "repo:maplibre/maplibre-agent-skills": "\"da99656558c8d9eddb41c2c7aeff21f1e4f035b6860d0b4e7747c48db7618f4a\"",
-  "repo:multica-ai/andrej-karpathy-skills": "\"03dd41c038897db29e8d854d13ad911e2bc912547c983c3e900368e865100d9b\"",
-  "repo:zircote-plugins/github-social": "\"fb5941a210bd8556dc332bddcd0583fc4cfdca93a80073f9351d8fbbc568a2c1\""
+  "list:h0ffmann:1": "\"66e28a3183d1c8060601caf0f11a62a842cc661af9d99cdf93a527462892a040\"",
+  "list:h0ffmann:2": "\"fe612a78c2fee1aa664f99e24439f31050e6d8167814925b1eaebf13d93ee7ad\"",
+  "list:marola-dev:1": "\"44769b377731e9c0882dabf5a68dad6662b56becd472d3a044f7736adec98d8e\"",
+  "repo:Cocoon-AI/architecture-diagram-generator": "\"736252cbd971bed5b44e60866adce8847e00928c6f897beb00e9845c205cefbb\"",
+  "repo:DietrichGebert/ponytail": "\"6d715961724cf4a533312b72b55733792993fc33858394eff39eeb9937faf3aa\"",
+  "repo:Graphify-Labs/graphify": "\"a88209b713f913dec845a31751af81dd584309991f1eb30fd91308d8594e8cab\"",
+  "repo:Leonxlnx/taste-skill": "\"a286d4e587a608789b38acacc205a29cf7079aac1c89ccfff156ddbd64d83f95\"",
+  "repo:Orchestra-Research/AI-Research-SKILLs": "\"aad3cf84668d4e138f67672a3c8eb208fccfb68ccf41229755c87a0357465b76\"",
+  "repo:anthropics/skills": "\"90e6c511c488b1d1dadf9bee3b217465ee3fc62e3dae45fb1ed6edc245b57fc1\"",
+  "repo:blader/humanizer": "\"6b059c42988875c29fd10a7000a32f83524753b008354ec2b81ba9870f017417\"",
+  "repo:cloudflare/skills": "\"ee6064f5ac45b5f91bf94e2f4c56613080bc258eeb6b05cc50fa11033fbc1697\"",
+  "repo:duckdb/duckdb-skills": "\"ded0bcb068917d019896396fb16c2d611486661f57b7651a19a851decf60dbe4\"",
+  "repo:emilkowalski/skills": "\"1973105694441b6ebbad92ea72cb3c4ec1311943df78b0cc83af4aaeba3742c5\"",
+  "repo:fabricioctelles/skills": "\"cd7396bce4662360c86bf7392b9db6ce1aa70bdf233e90c5f7e54864e434b826\"",
+  "repo:mapbox/mapbox-agent-skills": "\"30c9e44568cf48a204ad7399ec6d8638d4cb6443d50f320df7ad2ae982f80645\"",
+  "repo:maplibre/maplibre-agent-skills": "\"a0c7bbb0a3207de6590ba805c5b43e94262dd0740af602b9b3acf62c9f5b1a86\"",
+  "repo:multica-ai/andrej-karpathy-skills": "\"5e452852e7e0d31e0e0728ab5af15156ee750a913e58a034f7f85e1d6883af48\"",
+  "repo:zircote-plugins/github-social": "\"49f0248ab37cd540e8593e8b5823790b161ce13964a5c2ff6d8efe17248a24fb\""
  },
  "listings": {
   "h0ffmann:1": {
@@ -45,7 +45,7 @@
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-23T16:29:44Z",
+     "pushed_at": "2026-11-30T17:26:18Z",
      "repo": "h0ffmann/awesome-neurosymbolic-ai"
     },
     {
@@ -115,7 +115,7 @@
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-20T15:50:33Z",
+     "pushed_at": "2026-11-30T17:22:41Z",
      "repo": "h0ffmann/h0ffmann"
     },
     {
@@ -265,7 +265,7 @@
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-28T13:35:19Z",
+     "pushed_at": "2026-11-30T18:51:52Z",
      "repo": "marola-dev/marola"
     },
     {
@@ -275,7 +275,7 @@
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-23T23:22:21Z",
+     "pushed_at": "2026-11-30T17:54:04Z",
      "repo": "marola-dev/marola-app"
     },
     {
@@ -285,22 +285,22 @@
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-23T17:11:31Z",
+     "pushed_at": "2026-11-30T18:09:14Z",
      "repo": "marola-dev/marola-corpus"
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-23T16:50:18Z",
+     "pushed_at": "2026-11-30T17:47:17Z",
      "repo": "marola-dev/marola-devkit"
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-23T17:05:36Z",
+     "pushed_at": "2026-11-30T16:45:02Z",
      "repo": "marola-dev/marola-ml"
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-23T17:26:19Z",
+     "pushed_at": "2026-11-30T18:25:04Z",
      "repo": "marola-dev/marola-oods"
     },
     {
@@ -310,12 +310,12 @@
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-27T19:10:58Z",
+     "pushed_at": "2026-11-30T18:55:41Z",
      "repo": "marola-dev/marola-site"
     },
     {
      "branch": "main",
-     "pushed_at": "2026-11-27T16:35:53Z",
+     "pushed_at": "2026-11-29T15:29:04Z",
      "repo": "marola-dev/marola-skills"
     },
     {
@@ -337,7 +337,7 @@
   },
   "repo:Graphify-Labs/graphify": {
    "branch": "v8",
-   "pushed_at": "2026-11-28T04:04:49Z",
+   "pushed_at": "2026-11-30T16:56:24Z",
    "repo": "Graphify-Labs/graphify"
   },
   "repo:Leonxlnx/taste-skill": {
@@ -372,7 +372,7 @@
   },
   "repo:emilkowalski/skills": {
    "branch": "main",
-   "pushed_at": "2026-11-15T12:42:50Z",
+   "pushed_at": "2026-11-29T17:58:00Z",
    "repo": "emilkowalski/skills"
   },
   "repo:fabricioctelles/skills": {
@@ -382,12 +382,12 @@
   },
   "repo:mapbox/mapbox-agent-skills": {
    "branch": "main",
-   "pushed_at": "2026-11-24T17:46:02Z",
+   "pushed_at": "2026-11-30T18:40:53Z",
    "repo": "mapbox/mapbox-agent-skills"
   },
   "repo:maplibre/maplibre-agent-skills": {
    "branch": "main",
-   "pushed_at": "2026-11-28T10:50:32Z",
+   "pushed_at": "2026-11-30T10:35:09Z",
    "repo": "maplibre/maplibre-agent-skills"
   },
   "repo:multica-ai/andrej-karpathy-skills": {
@@ -535,15 +535,15 @@
    }
   },
   "marola-dev/marola-ml:.claude/skills/skills.lock": {
-   "blob": "7ba7ada55ff47a09c6dc63c30a78697ff762e269",
+   "blob": "c6b3a8b45e91ca660b6c90f9068e41d9de1d3ca6",
    "skills": {
     "routing": {
-     "commit": "beeb5a95091960e50bf09cb7ea7bc14d3fa2a90f",
+     "commit": "de32b239749ae15e358cf97263bbf7a78bfab52f",
      "hold": null,
      "local_edits": null,
      "path": "skills/routing",
      "upstream": "marola-dev/marola-devkit",
-     "upstream_blob": "242f703b88082a6f48965414974fdb6a09e7de75"
+     "upstream_blob": "7fa1df06189b6c7cc1ca4685169d65d46843ada1"
     }
    }
   },
@@ -565,7 +565,7 @@
    "skills": {}
   },
   "marola-dev/marola-site:.claude/skills/skills.lock": {
-   "blob": "fcf77be358a2e9254f053d6f0f4b5fc5dda7c100",
+   "blob": "f4c0d696ff478b3c22495773dee6e351fd94ee34",
    "skills": {
     "break-ui": {
      "commit": "e8a175de22ae1e49370fc144c1f3bb9aeedf988d",
@@ -598,6 +598,22 @@
      "path": "skills/frontend-design",
      "upstream": "anthropics/skills",
      "upstream_blob": "a5333457c414d20d625f307df945842c0952ecc3"
+    },
+    "grill-me": {
+     "commit": "fcf0071560d32913c9d4f820e0d7ca467c881619",
+     "hold": null,
+     "local_edits": null,
+     "path": "skills/productivity/grill-me",
+     "upstream": "mattpocock/skills",
+     "upstream_blob": "3947ff9c4ad980d14fc07fccbf659d47c114e81d"
+    },
+    "grilling": {
+     "commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+     "hold": null,
+     "local_edits": null,
+     "path": "skills/productivity/grilling",
+     "upstream": "mattpocock/skills",
+     "upstream_blob": "d2f09a18e6a6c65c55f1271ba08dfeaf06f0bed3"
     },
     "karpathy-guidelines": {
      "commit": "64723a49ea6117894304eb491f0d32a60570bf45",
@@ -730,7 +746,7 @@
    "branch": "v8",
    "group": "watch",
    "owner": "Graphify-Labs",
-   "pushed_at": "2026-11-28T04:04:49Z",
+   "pushed_at": "2026-11-30T16:56:24Z",
    "repo": "Graphify-Labs/graphify"
   },
   "Leonxlnx/taste-skill": {
@@ -779,7 +795,7 @@
    "branch": "main",
    "group": "watch",
    "owner": "emilkowalski",
-   "pushed_at": "2026-11-15T12:42:50Z",
+   "pushed_at": "2026-11-29T17:58:00Z",
    "repo": "emilkowalski/skills"
   },
   "fabricioctelles/skills": {
@@ -800,7 +816,7 @@
    "branch": "main",
    "group": "own",
    "owner": "h0ffmann",
-   "pushed_at": "2026-11-23T16:29:44Z",
+   "pushed_at": "2026-11-30T17:26:18Z",
    "repo": "h0ffmann/awesome-neurosymbolic-ai"
   },
   "h0ffmann/closed-source": {
@@ -814,7 +830,7 @@
    "branch": "main",
    "group": "own",
    "owner": "h0ffmann",
-   "pushed_at": "2026-11-20T15:50:33Z",
+   "pushed_at": "2026-11-30T17:22:41Z",
    "repo": "h0ffmann/h0ffmann"
   },
   "h0ffmann/proof": {
@@ -835,14 +851,14 @@
    "branch": "main",
    "group": "watch",
    "owner": "mapbox",
-   "pushed_at": "2026-11-24T17:46:02Z",
+   "pushed_at": "2026-11-30T18:40:53Z",
    "repo": "mapbox/mapbox-agent-skills"
   },
   "maplibre/maplibre-agent-skills": {
    "branch": "main",
    "group": "watch",
    "owner": "maplibre",
-   "pushed_at": "2026-11-28T10:50:32Z",
+   "pushed_at": "2026-11-30T10:35:09Z",
    "repo": "maplibre/maplibre-agent-skills"
   },
   "marola-dev/.github": {
@@ -863,7 +879,7 @@
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-28T13:35:19Z",
+   "pushed_at": "2026-11-30T18:51:52Z",
    "repo": "marola-dev/marola"
   },
   "marola-dev/marola-agents": {
@@ -877,7 +893,7 @@
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-23T23:22:21Z",
+   "pushed_at": "2026-11-30T17:54:04Z",
    "repo": "marola-dev/marola-app"
   },
   "marola-dev/marola-clock": {
@@ -891,28 +907,28 @@
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-23T17:11:31Z",
+   "pushed_at": "2026-11-30T18:09:14Z",
    "repo": "marola-dev/marola-corpus"
   },
   "marola-dev/marola-devkit": {
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-23T16:50:18Z",
+   "pushed_at": "2026-11-30T17:47:17Z",
    "repo": "marola-dev/marola-devkit"
   },
   "marola-dev/marola-ml": {
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-23T17:05:36Z",
+   "pushed_at": "2026-11-30T16:45:02Z",
    "repo": "marola-dev/marola-ml"
   },
   "marola-dev/marola-oods": {
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-23T17:26:19Z",
+   "pushed_at": "2026-11-30T18:25:04Z",
    "repo": "marola-dev/marola-oods"
   },
   "marola-dev/marola-research": {
@@ -926,14 +942,14 @@
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-27T19:10:58Z",
+   "pushed_at": "2026-11-30T18:55:41Z",
    "repo": "marola-dev/marola-site"
   },
   "marola-dev/marola-skills": {
    "branch": "main",
    "group": "own",
    "owner": "marola-dev",
-   "pushed_at": "2026-11-27T16:35:53Z",
+   "pushed_at": "2026-11-29T15:29:04Z",
    "repo": "marola-dev/marola-skills"
   },
   "marola-dev/marola-swim": {
@@ -1177,6 +1193,23 @@
    "pin": "",
    "repo": "DietrichGebert/ponytail",
    "tag": "backend",
+   "upstream": "",
+   "upstream_of": ""
+  },
+  "Graphify-Labs/graphify:skills/graphify/SKILL.md": {
+   "blob": "a06fddb7287b95e6f0eb673dfe347a7aecc3c2f4",
+   "changed": "2026-11-30",
+   "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. ",
+   "first_seen": "2026-11-30",
+   "group": "watch",
+   "hold": "",
+   "kind": "skill",
+   "local_edits": "",
+   "name": "graphify",
+   "path": "skills/graphify/SKILL.md",
+   "pin": "",
+   "repo": "Graphify-Labs/graphify",
+   "tag": "untagged",
    "upstream": "",
    "upstream_of": ""
   },
@@ -3969,8 +4002,8 @@
    "upstream_of": ""
   },
   "emilkowalski/skills:skills/gestures/SKILL.md": {
-   "blob": "71fb5af14cf57ce9b052bfbf22dad8e4c71e3ac1",
-   "changed": "2026-11-17",
+   "blob": "94c0e891ff6dc4479eca3c5582b34b6d591d76dd",
+   "changed": "2026-11-30",
    "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture \u2014 dr",
    "first_seen": "2026-11-17",
    "group": "watch",
@@ -4037,8 +4070,8 @@
    "upstream_of": ""
   },
   "emilkowalski/skills:skills/pick-ui-library/SKILL.md": {
-   "blob": "fca76b8792f0b2e72623a25ffb182c2c46d3fbc0",
-   "changed": "2026-11-17",
+   "blob": "0daa705dd8e988bebedbb9f5383667c421273c7e",
+   "changed": "2026-11-30",
    "description": "Pick the library for a frontend task from a curated list \u2014 primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
    "first_seen": "2026-10-15",
    "group": "watch",
@@ -6729,8 +6762,8 @@
    "upstream_of": ""
   },
   "marola-dev/marola-ml:.claude/skills/routing/SKILL.md": {
-   "blob": "242f703b88082a6f48965414974fdb6a09e7de75",
-   "changed": "2026-10-29",
+   "blob": "7fa1df06189b6c7cc1ca4685169d65d46843ada1",
+   "changed": "2026-11-30",
    "description": "Pick the cheapest source for a question about where something lives in marola, before reading any tree. Use for cross-repo questions (what produces, consumes, pins or triggers an image, release asset,",
    "first_seen": "2026-10-29",
    "group": "own",
@@ -6738,20 +6771,20 @@
    "kind": "skill",
    "local_edits": "",
    "lock": {
-    "commit": "beeb5a95091960e50bf09cb7ea7bc14d3fa2a90f",
+    "commit": "de32b239749ae15e358cf97263bbf7a78bfab52f",
     "hold": null,
     "local_edits": null,
     "path": "skills/routing",
     "upstream": "marola-dev/marola-devkit",
-    "upstream_blob": "242f703b88082a6f48965414974fdb6a09e7de75"
+    "upstream_blob": "7fa1df06189b6c7cc1ca4685169d65d46843ada1"
    },
    "name": "routing",
    "path": ".claude/skills/routing/SKILL.md",
-   "pin": "beeb5a95091960e50bf09cb7ea7bc14d3fa2a90f",
+   "pin": "de32b239749ae15e358cf97263bbf7a78bfab52f",
    "repo": "marola-dev/marola-ml",
    "review": "new",
    "tag": "untagged",
-   "upstream": "behind upstream",
+   "upstream": "pinned",
    "upstream_of": "marola-dev/marola-devkit:skills/routing/SKILL.md"
   },
   "marola-dev/marola-oods:.claude/skills/routing/SKILL.md": {
@@ -6955,6 +6988,58 @@
    "tag": "FE",
    "upstream": "pinned",
    "upstream_of": "anthropics/skills:skills/frontend-design/SKILL.md"
+  },
+  "marola-dev/marola-site:.claude/skills/grill-me/SKILL.md": {
+   "blob": "3947ff9c4ad980d14fc07fccbf659d47c114e81d",
+   "changed": "2026-11-30",
+   "description": "A relentless interview to sharpen a plan or design.",
+   "first_seen": "2026-11-30",
+   "group": "own",
+   "hold": "",
+   "kind": "skill",
+   "local_edits": "",
+   "lock": {
+    "commit": "fcf0071560d32913c9d4f820e0d7ca467c881619",
+    "hold": null,
+    "local_edits": null,
+    "path": "skills/productivity/grill-me",
+    "upstream": "mattpocock/skills",
+    "upstream_blob": "3947ff9c4ad980d14fc07fccbf659d47c114e81d"
+   },
+   "name": "grill-me",
+   "path": ".claude/skills/grill-me/SKILL.md",
+   "pin": "fcf0071560d32913c9d4f820e0d7ca467c881619",
+   "repo": "marola-dev/marola-site",
+   "review": "new",
+   "tag": "untagged",
+   "upstream": "pinned",
+   "upstream_of": "mattpocock/skills:skills/productivity/grill-me/SKILL.md"
+  },
+  "marola-dev/marola-site:.claude/skills/grilling/SKILL.md": {
+   "blob": "d2f09a18e6a6c65c55f1271ba08dfeaf06f0bed3",
+   "changed": "2026-11-30",
+   "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+   "first_seen": "2026-11-30",
+   "group": "own",
+   "hold": "",
+   "kind": "skill",
+   "local_edits": "",
+   "lock": {
+    "commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+    "hold": null,
+    "local_edits": null,
+    "path": "skills/productivity/grilling",
+    "upstream": "mattpocock/skills",
+    "upstream_blob": "d2f09a18e6a6c65c55f1271ba08dfeaf06f0bed3"
+   },
+   "name": "grilling",
+   "path": ".claude/skills/grilling/SKILL.md",
+   "pin": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+   "repo": "marola-dev/marola-site",
+   "review": "new",
+   "tag": "untagged",
+   "upstream": "pinned",
+   "upstream_of": "mattpocock/skills:skills/productivity/grilling/SKILL.md"
   },
   "marola-dev/marola-site:.claude/skills/karpathy-guidelines/SKILL.md": {
    "blob": "6a62d0441753157ca6ca50479e490c2948033adb",
