@@ -149,26 +149,26 @@ todo dia a partir de [`data/curated.json`](data/curated.json). Até juntar 30 di
 <!-- top-repos:start -->
 | # | Repository | Stars | Forks | Gained | Tag | Why it is here |
 |---|---|---|---|---|---|---|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 336,278 | 28,330 | +30,057 | backend | An engineer's day-to-day skills; the most starred skills repo this month |
-| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 80,508 | 5,477 | +28,188 | backend | Multi-phase security audit with machine-readable findings, for the app and the site |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 313,511 | 46,028 | +21,264 | backend | A whole agent harness (skills, memory, security); compare with marola-devkit before borrowing |
-| 4 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 120,847 | 10,523 | +16,605 | backend | Memory across sessions; overlaps the devkit's `obsidian-vault` handoffs |
-| 5 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 76,083 | 5,254 | +13,378 | FE | Diagram design rules for docs and READMEs (MIP-0068's diagrams) |
-| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 101,739 | 6,971 | +10,459 | FE | Architecture and workflow diagrams as self-contained HTML; the same job as the umbrella's `architecture-diagram` |
-| 7 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 121,563 | 12,648 | +9,952 | backend | Production engineering skills: testing, performance, review |
-| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 57,433 | 4,647 | +8,506 | backend | Code review skills, next to `ponytail-review` and Claude Code Review |
-| 9 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 110,374 | 12,448 | +5,574 | FE | Design-system skills for agent-built UI; a candidate next to marola-site's `design-taste-frontend` |
-| 10 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28,305 | 2,546 | +5,055 | research | Scans a skill for risks before it is installed; automates part of this repo's audit |
-| 11 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,063 | 5,151 | +3,840 | research | 177 science skills: scientific writing, peer review, marine carbonate chemistry, CFD, GPU, Polars and Dask |
-| 12 | [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) | 12,851 | 517 | +3,298 | backend | Git worktrees for parallel agents, the devkit's stacked-PR worktrees |
-| 13 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 34,627 | 2,391 | +1,833 | backend | Context-window savings for agents, the token budget this repo optimises for |
-| 14 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 37,668 | 4,272 | +1,116 | research | A curated directory of 1,000+ skills, to search before writing one |
-| 15 | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,061 | 760 | +625 | FE | draw.io diagrams from text, for proposal and docs figures |
-| 16 | [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | 20,442 | 2,702 | +472 | research | NotebookLM from an agent, for literature and proposal reading |
-| 17 | [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15,396 | 1,575 | +148 | DE | Turns documentation sites, repos and PDFs into skills, e.g. the WAVEWATCH III manual for ww3-gpu |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 345,034 | 29,326 | +38,813 | backend | An engineer's day-to-day skills; the most starred skills repo this month |
+| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 85,152 | 5,873 | +32,832 | backend | Multi-phase security audit with machine-readable findings, for the app and the site |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,340 | 47,056 | +29,093 | backend | A whole agent harness (skills, memory, security); compare with marola-devkit before borrowing |
+| 4 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 81,539 | 5,600 | +18,834 | FE | Diagram design rules for docs and READMEs (MIP-0068's diagrams) |
+| 5 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122,604 | 10,716 | +18,362 | backend | Memory across sessions; overlaps the devkit's `obsidian-vault` handoffs |
+| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 107,924 | 7,487 | +16,644 | FE | Architecture and workflow diagrams as self-contained HTML; the same job as the umbrella's `architecture-diagram` |
+| 7 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 124,214 | 12,929 | +12,603 | backend | Production engineering skills: testing, performance, review |
+| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59,258 | 4,687 | +10,331 | backend | Code review skills, next to `ponytail-review` and Claude Code Review |
+| 9 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 111,968 | 12,584 | +7,168 | FE | Design-system skills for agent-built UI; a candidate next to marola-site's `design-taste-frontend` |
+| 10 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 29,486 | 2,685 | +6,236 | research | Scans a skill for risks before it is installed; automates part of this repo's audit |
+| 11 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 60,282 | 5,252 | +5,059 | research | 177 science skills: scientific writing, peer review, marine carbonate chemistry, CFD, GPU, Polars and Dask |
+| 12 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 36,749 | 2,490 | +3,955 | backend | Context-window savings for agents, the token budget this repo optimises for |
+| 13 | [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) | 13,018 | 531 | +3,465 | backend | Git worktrees for parallel agents, the devkit's stacked-PR worktrees |
+| 14 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 38,013 | 4,451 | +1,461 | research | A curated directory of 1,000+ skills, to search before writing one |
+| 15 | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,244 | 774 | +808 | FE | draw.io diagrams from text, for proposal and docs figures |
+| 16 | [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | 20,563 | 2,711 | +593 | research | NotebookLM from an agent, for literature and proposal reading |
+| 17 | [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15,480 | 1,598 | +232 | DE | Turns documentation sites, repos and PDFs into skills, e.g. the WAVEWATCH III manual for ww3-gpu |
 | 18 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 126,931 | 12,243 | +0 | backend | Codebase knowledge graph; marola adopts it through MIP-0076 (docs/4-reference_graphify.md) |
 | 19 | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) |  |  |  | research | ML research and training skills, for marola-ml's fine-tune and benchmark |
-| 20 | [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | 10,387 | 667 | +-163 | DE | Distils skills from past sessions and prunes unused ones |
+| 20 | [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | 10,510 | 672 | +-40 | DE | Distils skills from past sessions and prunes unused ones |
 <!-- top-repos:end -->
 
 ## Achados da revisão
